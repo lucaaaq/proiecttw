@@ -1,0 +1,19 @@
+{
+  "acorduri": [
+    {
+      "tasta": "KeyA",
+      "nume": "A Minor",
+      "frecvente": [110, 164.8, 220, 261.6, 329.6]
+    },
+    {
+      "tasta": "KeyS",
+      "nume": "C Major",
+      "frecvente": [130.8, 164.8, 261.6, 329.6, 392.0]
+    },
+    {
+      "tasta": "KeyD",
+      "nume": "F Major",
+      "frecvente": [174.6, 220, 261.6, 349.2, 440]
+    }
+  ]
+}

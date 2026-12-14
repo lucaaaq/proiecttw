@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>King Krule // Chitară Interactivă</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="proiect-style.css"> 
+    <link rel="stylesheet" href="guitar-style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="section-container content-header">
+            <a href="proiect.html" class="main-title">KING KRULE</a>
+        </div>
+    </header>
+
+    <main class="guitar-container">
+        <h1>Interactive Guitar</h1>
+        <p>Hold down the <strong>A, S, D</strong> keys and strum the strings to play!</p>
+
+        <div id="guitar-neck" class="neck">
+            </div>
+
+        <div id="info-acord">
+            Current Chord: -
+        </div>
+
+        <div class="controls-panel">
+            
+            <div id="zona-login" class="control-group">
+                <h3>Session Authentification</h3>
+                <input type="text" id="input-nume" placeholder="Username (letters only)">
+                <button id="btn-login" class="hero-button">Log In</button>
+            </div>
+            
+            <div id="zona-user" class="control-group hidden">
+                <h3>Hello, <span id="nume-user-afisat"></span>!</h3>
+                <p>Session started at: <span id="timp-login" style="color:#a33a12"></span></p>
+                <button id="btn-logout" class="hero-button">Log Out</button>
+            </div>
+
+            <div class="control-group">
+                <h3>Audio & Physics</h3>
+                
+                <div style="margin-bottom: 15px;">
+                    <label style="font-size: 0.9em; color: #ccc;">String Gauge:</label><br>
+                    <button id="btn-light" class="hero-button" style="font-size: 0.7em; padding: 5px 10px;">Light</button>
+                    <button id="btn-heavy" class="hero-button" style="font-size: 0.7em; padding: 5px 10px;">Heavy</button>
+                </div>
+
+                <label for="volum-slider">Volume:</label>
+                <input type="range" id="volum-slider" min="0" max="1" step="0.1" value="0.5">
+                <br><br>
+                <label style="cursor: pointer;">
+                    <input type="checkbox" id="checkbox-metronom"> 
+                    Metronome (60 BPM)
+                </label>
+            </div>
+
+            <div class="control-group">
+                <h3>Save Chord Preset</h3>
+                <p style="font-size: 0.8em; color: #888; margin-top:0;">(At least 3 characters)</p>
+                <input type="text" id="nume-preset" placeholder="Preset name (ex: Dmaj7)">
+                <button id="btn-salvare-preset" class="hero-button">Save</button>
+                
+                <ul id="lista-preseturi" style="margin-top: 15px;"></ul>
+            </div>
+
+        </div> </main>
+
+    <footer class="site-footer">
+
+        <div class="social-buttons-container">
+
+            <a href="https://www.instagram.com/edgar_the_breathtaker" class="social-button">
+                <div class="cover">
+                    <i class="fa-brands fa-instagram"></i>
+                </div>
+                <div class="inner">
+                    @edgar_the_breathtaker
+                </div>
+            </a>
+
+            <a href="https://www.youtube.com/@edgar_the_breathtaker" class="social-button">
+                <div class="cover">
+                    <i class="fa-brands fa-youtube"></i>
+                </div>
+                <div class="inner">
+                    @edgar_the_breathtaker
+                </div>
+            </a>
+
+            <a href="https://open.spotify.com/artist/4wyNyxs74Ux8UIDopNjIai" class="social-button">
+                <div class="cover">
+                    <i class="fa-brands fa-spotify"></i>
+                </div>
+                <div class="inner">
+                    @kingkrule
+                </div>
+            </a>
+
+        </div>
+    </footer>
+
+    <script src="guitar.js"></script>
+</body>
+</html>
